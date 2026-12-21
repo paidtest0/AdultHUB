@@ -1,0 +1,5 @@
+SUPABASE_URL=https://your-project-id.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
+TELEGRAM_BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
+ADMIN_TELEGRAM_ID=123456789
+TELEGRAM_WEBHOOK_SECRET=my_super_secret_webhook_token_99
