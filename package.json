@@ -1,0 +1,17 @@
+{
+  "name": "nox-stream-ott",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.10",
+    "hono": "^4.6.15"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
